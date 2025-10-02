@@ -1,0 +1,1 @@
+// Prisma User model (see schema.prisma for details)

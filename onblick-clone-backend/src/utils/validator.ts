@@ -1,0 +1,1 @@
+// Example for future expansion: Add reusable validation functions here
